@@ -101,6 +101,20 @@ for my final milestone1
 I opened the provided 2D Unity starter project and checked the Main scene. The scene already includes the Player, GameController, Canvas, and EventSystem. I also confirmed that the game timer is set to 30 seconds.
 I started building the environment by creating a Grid and a rectangular Tilemap. The Tilemap will be used to create the ground and platforms for the 2D platforming level. I add a Tilemap Collider 2D so the player can stand and jump on these surfaces.
 
+### W10
+Gaozan Ye, he/him 
+Table 8. Group members: Anzhe Huang, Wei Chen. 
+Using my group's Final Plan from last week as a base, I have added more detail on how I think item rarity and the associated score will work.
+Link to my more detailed Final Plan: https://docs.google.com/drawings/d/1286u662xloXkmZQefktn-Hat1Bzrf9WbO-rhysgP6_E/edit?usp=sharing
+Read through FM2 criteria. 
+Included an ItemRarity enumeration type, taking one of the values Common, Uncommon, Rare.
+Each kickable item would have a corresponding ItemRarity.
+When a kicked item hits something else, the appropriate number of items would be added to the relevant total, in the GameController.
+Show totals for all 3 rarities of items in the Checklist.
+Final score would be number of Common plus 2 times number of Uncommon plus 3 times number of Rare.
+Fleshed out relationships between Player, various Kickable Items, GameController and various UI.
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
